@@ -18,6 +18,9 @@ bambu'yu projenize dahil etmek<br>
 `bambu.engine_init(500,500)` 500 e 500 lük bir pencere oluşturduk<br>
 
 ## Ses Oynatmak
-
+bambu ile ses oynatma işlemi için 
+```import bambu
+app = bambu()
+app.play("sound_file.mp3", repeat=True)```
 (6/7/2021)
 
