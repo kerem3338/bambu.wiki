@@ -13,7 +13,7 @@ Bambu için gerekli python sürümü: 3.8+ (3.8 sürümlerde hatalar ile karşı
 ### Kullanmaya başlamak
 `import bambu` bambu'yu dahil etmek<br>
 `bambu = bambu.bambu()` bambu'yu tanımlama<br>
-`engine_init(500, 500)` pencere oluşturma<br>
+`engine_init()` pencere oluşturma (tür: int)<br>
 
 ## Ses Oynatmak
 bambu ile ses oynatma işlemi için `play()` kullanılır (varsayılan olarak ses dosyanız bir döngü içerisinde oynatılmaz)<br>
@@ -23,7 +23,9 @@ bambu ile ses oynatma işlemi için `play()` kullanılır (varsayılan olarak se
 `music.unpause()` sesin duraklatmasını kaldırırzbrZ
 `music.stop()` oynatılan sesi durdur<br>
 
-## Görsel/Çizim
-`background()` arkaplan rengini ayarlar (rgb ile)
+## Ekran
+`title()` pencere başlığını değiştirir (tür: Str)
+`background()` arkaplan rengini ayarlar (rgb) (tür: int)<br>
+`screen_update()` ekranı günceller<br>
 (6/7/2021)
 
