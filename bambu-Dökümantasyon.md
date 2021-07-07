@@ -1,7 +1,7 @@
 ## Bambu'yu kurmak
-Bambu için gerekli python sürümü: 3.8+ (3.8 sürümlerde hatalar ile karşılaşabilirsiniz!)
+Bambu için gerekli python sürümü: 3.8+ (3.8'den aşağı sürümlerde hatalar ile karşılaşabilirsiniz!)
 
-***
+<br>
 
 ### Windows/Linux kurulumu (git ile kurulum)
 `git clone https://github.com/kerem3338/bambu`<br>
