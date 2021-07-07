@@ -20,7 +20,7 @@ bambu ile ses oynatma işlemi için `play()` kullanılır (varsayılan olarak se
 `music.play("sound.mid", repeat=True)` ses dosyasını sürekli oynatacaktır<br>
 `music.play("sound.mid", repeat=False)` ses dosyasını oynatacaktır<br>
 `music.pause()` oynatılan sesi duraklatır<br>
-`music.unpause()` sesin duraklatmasını kaldırırzbrZ
+`music.unpause()` sesin duraklatmasını kaldırır<br>
 `music.stop()` oynatılan sesi durdur<br>
 
 ## Ekran
