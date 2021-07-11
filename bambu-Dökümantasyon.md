@@ -24,7 +24,7 @@ bambu ile ses oynatma işlemi için `play()` kullanılır (varsayılan olarak se
 `music.stop()` oynatılan sesi durdur<br>
 
 ## Ekran
-`title()` pencere başlığını değiştirir (tür: Str)<br>
+`set_title()` pencere başlığını değiştirir (tür: Str)<br>
 `background_color()` arkaplan rengini ayarlar (rgb) (tür: int)<br>
 `background_pic()`arkaplan fotoğrafını ayarlar (tür: str)<br>
 `screen_update()` ekranı günceller<br>
