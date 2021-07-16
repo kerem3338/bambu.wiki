@@ -29,5 +29,8 @@ bambu ile ses oynatma işlemi için `play()` kullanılır (varsayılan olarak se
 `load_icon()` Pencere ikon unu değiştirir (tür: Str)<br>
 `background_color()` Arkaplan rengini ayarlar (rgb) (tür: int)<br>
 `screen_update()` Ekranı günceller<br>
-(6/7/2021)
+`engine.stop()` motoru kapatır<br>
+
+
+(16/7/2021)
 
