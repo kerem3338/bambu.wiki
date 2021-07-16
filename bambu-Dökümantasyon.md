@@ -17,16 +17,17 @@ Bambu için gerekli python sürümü: 3.8+ (3.8'den aşağı sürümlerde hatala
 
 ## Ses Oynatmak
 bambu ile ses oynatma işlemi için `play()` kullanılır (varsayılan olarak ses dosyanız bir döngü içerisinde oynatılmaz)<br>
-`music.play("sound.mid", repeat=True)` ses dosyasını sürekli oynatacaktır<br>
-`music.play("sound.mid", repeat=False)` ses dosyasını oynatacaktır<br>
-`music.pause()` oynatılan sesi duraklatır<br>
-`music.unpause()` sesin duraklatmasını kaldırır<br>
-`music.stop()` oynatılan sesi durdur<br>
+`music_play("sound.mid", repeat=True)` ses dosyasını sürekli oynatacaktır<br>
+`music_play("sound.mid", repeat=False)` ses dosyasını oynatacaktır<br>
+`music_pause()` oynatılan sesi duraklatır<br>
+`music_unpause()` sesin duraklatmasını kaldırır<br>
+`music_stop()` oynatılan sesi durdur<br>
 
 ## Ekran
-`set_title()` pencere başlığını değiştirir (tür: Str)<br>
-`background_color()` arkaplan rengini ayarlar (rgb) (tür: int)<br>
-`background_pic()`arkaplan fotoğrafını ayarlar (tür: str)<br>
-`screen_update()` ekranı günceller<br>
+`set_title()` Pencere başlığını değiştirir (tür: Str)<br>
+`set_window_size()` Pencere boyutunu ayarlar (tür: İnt)<br>
+`load_icon()` Pencere ikon unu değiştirir (tür: Str)<br>
+`background_color()` Arkaplan rengini ayarlar (rgb) (tür: int)<br>
+`screen_update()` Ekranı günceller<br>
 (6/7/2021)
 
