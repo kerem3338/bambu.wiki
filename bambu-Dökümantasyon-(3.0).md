@@ -1,4 +1,4 @@
-## Bambu'yu kurmak
+**Bambu'yu kurmak**
 Bambu için gerekli python sürümü: 3.8+ (3.8'den aşağı sürümlerde hatalar ile karşılaşabilirsiniz!)
 
 <br>
