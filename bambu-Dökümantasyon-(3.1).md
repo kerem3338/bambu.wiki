@@ -25,7 +25,8 @@ bambu ile ses oynatma işlemi için `play()` kullanılır (varsayılan olarak se
 `set_title()` Pencere başlığını değiştirir (tür: Str)<br>
 `set_window_size()` Pencere boyutunu ayarlar (tür: İnt)<br>
 `load_icon()` Pencere ikon unu değiştirir (tür: Str)<br>
-`background_color()` Arkaplan rengini ayarlar (rgb) (tür: int)<br>
+`background_color()` Arkaplan rengini ayarlar (kullanım: background_color("red"))
+`background_color_rgb()` Arkaplan rengini ayaralar (rgb) (Tür: İnt)
 `screen_update()` Ekranı günceller<br>
 `engine.stop()` motoru kapatır<br>
 
