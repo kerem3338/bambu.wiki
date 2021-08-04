@@ -1,4 +1,4 @@
-**Bambu'yu kurmak**
+**Bambu'yu kurmak**<br>
 Bambu için gerekli python sürümü: 3.8+ (3.8'den aşağı sürümlerde hatalar ile karşılaşabilirsiniz!)
 
 <br>
@@ -13,7 +13,7 @@ Bambu için gerekli python sürümü: 3.8+ (3.8'den aşağı sürümlerde hatala
 `bambu = bambu.bambu()` bambu'yu tanımlama<br>
 `engine_init()` pencere oluşturma (tür: int)<br>
 
-**Motor Ayarları**
+**Motor Ayarları**<br>
 `get_engine_path()` motoru çalıştığı dosya konumunu döndürür.<br>
 `set_engine_path()` motorun çalıştığı dosya konumunu değiştirir. (ergüman sayısı: 1)<br>
 
