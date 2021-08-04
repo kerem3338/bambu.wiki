@@ -37,5 +37,5 @@ bambu ile ses oynatma işlemi için `play()` kullanılır (varsayılan olarak se
 `take_screenshoot()` ekran foroğrafı çeker (gerekli ergüman: 'filename')
 
 
-(16/7/2021)
+(4/8/2021)
 
