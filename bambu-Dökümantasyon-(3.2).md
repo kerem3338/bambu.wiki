@@ -13,6 +13,10 @@ Bambu için gerekli python sürümü: 3.8+ (3.8'den aşağı sürümlerde hatala
 `bambu = bambu.bambu()` bambu'yu tanımlama<br>
 `engine_init()` pencere oluşturma (tür: int)<br>
 
+**Motor Ayarları**
+`get_engine_path()` motoru çalıştığı dosya konumunu döndürür.<br>
+`set_engine_path()` motorun çalıştığı dosya konumunu değiştirir. (ergüman sayısı: 1)<br>
+
 ## Ses Oynatmak
 bambu ile ses oynatma işlemi için `play()` kullanılır (varsayılan olarak ses dosyanız bir döngü içerisinde oynatılmaz)<br>
 `music_play("sound.mid", repeat=True)` ses dosyasını sürekli oynatacaktır<br>
@@ -29,6 +33,8 @@ bambu ile ses oynatma işlemi için `play()` kullanılır (varsayılan olarak se
 `background_color_rgb()` Arkaplan rengini ayaralar (rgb) (Tür: İnt)
 `screen_update()` Ekranı günceller<br>
 `engine.stop()` motoru kapatır<br>
+`loop()` oluşturulan pencerenin kapanmamasını sağlar.<br>
+`take_screenshoot()` ekran foroğrafı çeker (gerekli ergüman: 'filename')
 
 
 (16/7/2021)
