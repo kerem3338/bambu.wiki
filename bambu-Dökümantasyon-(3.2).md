@@ -2,7 +2,7 @@
 Bambu için gerekli python sürümü: 3.8+ (3.8'den aşağı sürümlerde hatalar ile karşılaşabilirsiniz!)
 
 <br>
-**Dökümantasyon yenilendi [Yeni-dökümantasyon-adresi](https://bambu-engine.glitch.me)
+**Dökümantasyon yenilendi [Yeni-dökümantasyon-adresi](https://bambu-engine.glitch.me)**
 <br>
 
 ### Windows/Linux kurulumu (git ile kurulum)
